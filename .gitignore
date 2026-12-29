@@ -1,0 +1,30 @@
+# ---------------- 构建产物与缓存（任意层级都不入库） ----------------
+.gradle/
+.kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+
+# ---------------- 临时目录（仅根目录） ----------------
+/captures/
+/.screenshots/
+
+# ---------------- 本地配置：含和风天气密钥，禁止入库 ----------------
+/local.properties
+
+# ---------------- IDE 与系统文件 ----------------
+*.iml
+.DS_Store
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deviceManager.xml
+.idea/deploymentTargetSelector.xml
+
+# ---------------- 签名文件（当前项目没有，预防误提交） ----------------
+*.jks
+*.keystore
+keystore.properties

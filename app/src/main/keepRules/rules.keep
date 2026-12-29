@@ -1,0 +1,11 @@
+# 本项目自定义 R8 规则（AGP 会把 src/main/keepRules 下的规则合并进 R8）
+
+# Gson 通过反射读写报文字段，DTO 必须整类保留，否则混淆后解析全为 null 且不报错
+-keep class com.example.weatherforecast.data.remote.dto.** { *; }
+
+# 内置省市清单同样由 Gson 反序列化
+-keep class com.example.weatherforecast.data.local.ProvinceCities { *; }
+
+# Gson 泛型签名
+-keepattributes Signature
+-keepattributes *Annotation*
